@@ -19,3 +19,8 @@ Me gusta jugar fútbol, me gusta jugar videojuegos y me gusta pasar tiempo con m
 
 ## Un Poco sobre los viajes que realizo
 - Me gusta viajar a diferentes partes del mundo, he visitado varios países de Centroamérica y Sudamérica.
+
+## Tareas en mi formación
+- Tareas sobre IA
+- Tareas sobre n8n
+- Tareas sobre Git
